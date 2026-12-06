@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reales - Real Estate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1. HEADER -->
+<header class="header">
+  <div class="container nav">
+    <a href="#" class="logo">Reales<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#properties">Properties</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="tel:+923001234567" class="phone">📞 +92 300 1234567</a>
+    <button class="menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('show')">☰</button>
+  </div>
+</header>
+
+<!-- 2. HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span class="badge">★ Trusted Real Estate</span>
+      <h1>Elegant Homes <br>For Sale</h1>
+      <p>Find your dream home with Reales. Modern design, prime location and best price — all in one place.</p>
+      <div class="hero-btns">
+        <a href="#properties" class="btn btn-dark">View Properties</a>
+        <a href="#contact" class="btn btn-light">Get In Touch</a>
+      </div>
+      <p class="price">Starting From <b>$250,000</b> | 4 Beds • 3 Baths</p>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&q=80" alt="Modern House">
+      <div class="hero-card">
+        <b>350+ Properties Sold</b><br><small>Happy Clients Across Pakistan</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. WE HANDLE EVERYTHING -->
+<section class="section">
+  <div class="container">
+    <h2 class="title">We Handle Everything</h2>
+    <p class="subtitle">From buying to paperwork, we take care of it all.</p>
+    <div class="grid-3">
+      <div class="card"><div class="icon">🏠</div><h3>Home Appraisal</h3><p>Get accurate market value of your home from our experts.</p></div>
+      <div class="card"><div class="icon">💰</div><h3>Price Negotiation</h3><p>We negotiate the best price for you, so you never overpay.</p></div>
+      <div class="card"><div class="icon">📄</div><h3>Paperwork Handling</h3><p>All legal documents and transfer process handled safely.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. BUYER / SELLER -->
+<section class="promo">
+  <div class="container promo-grid">
+    <div class="promo-box dark">
+      <h3>Want to Sell a Home?</h3>
+      <p>Sell faster with our marketing and verified buyers.</p>
+      <a href="#contact" class="btn btn-light">Sell Your Home →</a>
+    </div>
+    <div class="promo-box light">
+      <h3>Want to Buy a Home?</h3>
+      <p>Explore verified listings and find your perfect home.</p>
+      <a href="#properties" class="btn btn-dark">Browse Homes →</a>
+    </div>
+  </div>
+</section>
+
+<!-- 5. ABOUT -->
+<section class="section" id="about">
+  <div class="container hero-grid">
+    <div class="hero-img"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80" alt="About"></div>
+    <div>
+      <span class="badge">About Us</span>
+      <h2 class="title" style="text-align:left">We Connect People With Their Dreams</h2>
+      <p>Reales helps families find homes they love. We believe every person deserves a place to call home.</p>
+      <div class="stats">
+        <div><b>10+</b><span>Years Experience</span></div>
+        <div><b>500+</b><span>Happy Clients</span></div>
+        <div><b>$12k</b><span>Average Buyer Savings</span></div>
+      </div>
+      <p>⭐ 4.9 / 5 — Rated by 200+ customers</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6. FEATURED PROPERTIES -->
+<section class="section gray" id="properties">
+  <div class="container">
+    <h2 class="title">Featured Properties</h2>
+    <p class="subtitle">Hand-picked homes for you</p>
+    <div class="grid-3">
+      <div class="prop-card">
+        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80">
+        <div class="prop-body"><span class="tag">For Sale</span><h3>Modern Villa, DHA Peshawar</h3><p class="loc">📍 Peshawar, Pakistan</p><p><b>$250,000</b></p><p>4 Beds • 3 Baths • 2500 sqft</p><a href="#" class="btn btn-dark small">View Details</a></div>
+      </div>
+      <div class="prop-card">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80">
+        <div class="prop-body"><span class="tag">For Sale</span><h3>Luxury House, Hayatabad</h3><p class="loc">📍 Hayatabad, Peshawar</p><p><b>$180,000</b></p><p>3 Beds • 2 Baths • 1800 sqft</p><a href="#" class="btn btn-dark small">View Details</a></div>
+      </div>
+      <div class="prop-card">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80">
+        <div class="prop-body"><span class="tag">For Sale</span><h3>Family Home, University Town</h3><p class="loc">📍 University Town, Peshawar</p><p><b>$320,000</b></p><p>5 Beds • 4 Baths • 3200 sqft</p><a href="#" class="btn btn-dark small">View Details</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. SERVICES -->
+<section class="section" id="services">
+  <div class="container">
+    <h2 class="title">Our Services</h2>
+    <div class="grid-3">
+      <div class="card"><h3>Leasing Advisory</h3><p>Best rental advice for owners and tenants.</p></div>
+      <div class="card"><h3>Strategy & Consulting</h3><p>Smart investment planning for your future.</p></div>
+      <div class="card"><h3>Space Enablement</h3><p>We help you use your space better.</p></div>
+      <div class="card"><h3>Portfolio Services</h3><p>Manage all your properties in one place.</p></div>
+      <div class="card"><h3>Facilities Management</h3><p>Maintenance, security and care for your property.</p></div>
+      <div class="card"><h3>Buy & Sell Support</h3><p>Complete support from viewing to transfer.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. TESTIMONIALS -->
+<section class="section gray">
+  <div class="container">
+    <h2 class="title">What Clients Say</h2>
+    <div class="grid-3">
+      <div class="card"><p>"Reales helped us find our dream home in just 2 weeks. Very professional!"</p><b>— Atiq Ur Rahman</b><br><small>Peshawar</small></div>
+      <div class="card"><p>"They sold my house at a great price. Paperwork was so easy."</p><b>— Sara Khan</b><br><small>Islamabad</small></div>
+      <div class="card"><p>"Best team for property buying. Honest and helpful."</p><b>— Bilal Ahmed</b><br><small>Lahore</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. RECENT NEWS -->
+<section class="section">
+  <div class="container">
+    <h2 class="title">Recent News</h2>
+    <div class="grid-3">
+      <div class="prop-card"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80"><div class="prop-body"><small>MARKET • 2 Dec 2026</small><h3>Property Prices Rising in Peshawar</h3><p>Demand for modern homes is increasing every month.</p><b>By Admin</b></div></div>
+      <div class="prop-card"><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&q=80"><div class="prop-body"><small>TIPS • 28 Nov 2026</small><h3>5 Tips Before Buying a Home</h3><p>Check location, documents and budget before you decide.</p><b>By Admin</b></div></div>
+      <div class="prop-card"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80"><div class="prop-body"><small>GUIDE • 20 Nov 2026</small><h3>How to Choose Your Dream Home</h3><p>Family size, school and office distance matters a lot.</p><b>By Admin</b></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. CONTACT -->
+<section class="section gray" id="contact">
+  <div class="container contact-grid">
+    <div><h2 class="title" style="text-align:left">Get In Touch With Us</h2><p>Have a question? Fill the form, we will contact you soon.</p><p>📍 Peshawar, Pakistan<br>📞 +92 300 1234567<br>✉️ info@reales.com</p></div>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <select><option>What Are You Looking For?</option><option>Buy a Home</option><option>Sell a Home</option><option>Rent</option></select>
+      <textarea rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn btn-dark">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- 11. FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><a href="#" class="logo">Reales<span>.</span></a><p>Your trusted real estate partner.</p></div>
+    <div><a href="#">Home</a><a href="#about">About</a><a href="#properties">Properties</a><a href="#contact">Contact</a></div>
+    <div><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">LinkedIn</a></div>
+  </div>
+  <p class="copy">© 2026 Reales. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
